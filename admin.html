@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SOUFIANE FAROUQ — Official Profile</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;600;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css" />
+<script defer src="assets/js/app.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script></head>
+  <body data-section="admin">
+    <header class="site-header" role="banner">
+  <a class="logo" href="index.html" aria-label="Home">Dynamite<span>•</span>SF</a>
+  <nav class="top-nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="career.html">Career</a>
+    <a href="championships.html">Championships</a>
+    <a href="highlights.html">Highlights</a>
+    <a href="medical.html">Medical</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+    <a href="admin.html" class="mod">Admin</a>
+  </nav>
+  <div class="header-actions">
+    <button class="btn btn-ghost" id="toggle-dark" aria-label="Toggle dark mode">⚫</button>
+    <button class="btn btn-ghost" id="font-plus" aria-label="Increase font size">A+</button>
+    <button class="btn btn-ghost" id="font-minus" aria-label="Decrease font size">A-</button>
+    <select id="lang" aria-label="Language">
+      <option value="en">EN</option>
+      <option value="ar">AR</option>
+      <option value="fr">FR</option>
+    </select>
+    <a class="btn btn-primary" href="spa/index.html" aria-label="Open SPA version">Open SPA</a>
+  </div>
+</header>
+<nav class="bottom-nav" aria-label="Bottom navigation">
+  <a href="index.html" aria-label="Home">🏠</a>
+  <a href="highlights.html" aria-label="Highlights">🎬</a>
+  <a href="championships.html" aria-label="Championships">🏅</a>
+  <a href="news.html" aria-label="News">📰</a>
+  <a href="contact.html" aria-label="Contact">✉️</a>
+</nav>
+    <main id="content" tabindex="-1">
+      <header class="page-hero">
+        <h1>Admin Panel (Demo)</h1>
+        <p>Add/edit fights, upload media, approve testimonials.</p>
+      </header>
+
+      <section class="admin grid-2">
+        <form id="fight-form" class="card" aria-label="Add fight">
+          <h3>Add Fight</h3>
+          <label>Year <input type="number" name="year" min="2000" max="2100" required></label>
+          <label>Opponent <input type="text" name="opponent" required></label>
+          <label>Result <input type="text" name="result" placeholder="Win/Loss/Draw" required></label>
+          <label>City <input type="text" name="city" required></label>
+          <label>Date <input type="text" name="date" placeholder="e.g., Dec 12" required></label>
+          <button class="btn btn-primary">Save</button>
+        </form>
+
+        <form id="testimonial-form" class="card" aria-label="Add testimonial">
+          <h3>Add Testimonial</h3>
+          <label>Author <input type="text" name="author" required></label>
+          <label>Role <input type="text" name="role" required></label>
+          <label>Quote <textarea name="quote" rows="4" required></textarea></label>
+          <button class="btn btn-primary">Submit for approval</button>
+        </form>
+
+        <div class="card" aria-label="Moderation">
+          <h3>Moderation Queue</h3>
+          <ul id="queue"></ul>
+          <h3>Approved</h3>
+          <ul id="approved"></ul>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+  <p>© 2025 Soufiane Farouq — Official profile. All rights reserved.</p>
+  <p>Media & Press: <a href="mailto:soufiane.ringtime@gmail.com">soufiane.ringtime@gmail.com</a></p>
+</footer>
+  </body>
+</html>

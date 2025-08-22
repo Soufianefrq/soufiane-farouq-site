@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SOUFIANE FAROUQ — Official Profile</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;600;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css" />
+<script defer src="assets/js/app.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script></head>
+  <body data-section="medical">
+    <header class="site-header" role="banner">
+  <a class="logo" href="index.html" aria-label="Home">Dynamite<span>•</span>SF</a>
+  <nav class="top-nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="career.html">Career</a>
+    <a href="championships.html">Championships</a>
+    <a href="highlights.html">Highlights</a>
+    <a href="medical.html">Medical</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+    <a href="admin.html" class="mod">Admin</a>
+  </nav>
+  <div class="header-actions">
+    <button class="btn btn-ghost" id="toggle-dark" aria-label="Toggle dark mode">⚫</button>
+    <button class="btn btn-ghost" id="font-plus" aria-label="Increase font size">A+</button>
+    <button class="btn btn-ghost" id="font-minus" aria-label="Decrease font size">A-</button>
+    <select id="lang" aria-label="Language">
+      <option value="en">EN</option>
+      <option value="ar">AR</option>
+      <option value="fr">FR</option>
+    </select>
+    <a class="btn btn-primary" href="spa/index.html" aria-label="Open SPA version">Open SPA</a>
+  </div>
+</header>
+<nav class="bottom-nav" aria-label="Bottom navigation">
+  <a href="index.html" aria-label="Home">🏠</a>
+  <a href="highlights.html" aria-label="Highlights">🎬</a>
+  <a href="championships.html" aria-label="Championships">🏅</a>
+  <a href="news.html" aria-label="News">📰</a>
+  <a href="contact.html" aria-label="Contact">✉️</a>
+</nav>
+    <main id="content" tabindex="-1">
+      <header class="page-hero muted">
+        <h1>Medical — Secure</h1>
+        <p>Authorized access only</p>
+      </header>
+      <section class="auth" aria-label="Access gate">
+        <p>Enter access code to view medical history (demo only):</p>
+        <input type="password" id="med-pass" aria-label="Access code" />
+        <button class="btn btn-primary" id="med-enter">Enter</button>
+        <p class="hint">Demo gate uses local-only check. Replace with server auth & HTTPS in production.</p>
+      </section>
+      <section id="med-content" hidden aria-label="Medical history">
+        <article class="card">
+          <h3>Medical History</h3>
+          <ul class="data-list">
+            <li>Broken Rib – 2021, during sparring. Treated by Dr. Hana Benali in Casablanca. Full recovery.</li>
+            <li>Severe Concussion – 2024, suffered during a match. Resulted in short-term memory loss but fully healed after rest and treatment.</li>
+            <li>Broken Right Hand – Surgery performed January 2025. Fully healed as of March 2025. No fights in early 2025 until recovery.</li>
+            <li>Knee Ligament Sprain – 2022, mild, no surgeries, returned to training in 6 weeks.</li>
+          </ul>
+          <p><strong>Last physical date:</strong> Refer to 2025 recovery clearance (fully healed as of March 2025).</p>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+  <p>© 2025 Soufiane Farouq — Official profile. All rights reserved.</p>
+  <p>Media & Press: <a href="mailto:soufiane.ringtime@gmail.com">soufiane.ringtime@gmail.com</a></p>
+</footer>
+  </body>
+</html>

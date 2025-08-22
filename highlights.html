@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SOUFIANE FAROUQ — Official Profile</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;600;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css" />
+<script defer src="assets/js/app.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script></head>
+  <body data-section="highlights">
+    <header class="site-header" role="banner">
+  <a class="logo" href="index.html" aria-label="Home">Dynamite<span>•</span>SF</a>
+  <nav class="top-nav" aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="career.html">Career</a>
+    <a href="championships.html">Championships</a>
+    <a href="highlights.html">Highlights</a>
+    <a href="medical.html">Medical</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+    <a href="admin.html" class="mod">Admin</a>
+  </nav>
+  <div class="header-actions">
+    <button class="btn btn-ghost" id="toggle-dark" aria-label="Toggle dark mode">⚫</button>
+    <button class="btn btn-ghost" id="font-plus" aria-label="Increase font size">A+</button>
+    <button class="btn btn-ghost" id="font-minus" aria-label="Decrease font size">A-</button>
+    <select id="lang" aria-label="Language">
+      <option value="en">EN</option>
+      <option value="ar">AR</option>
+      <option value="fr">FR</option>
+    </select>
+    <a class="btn btn-primary" href="spa/index.html" aria-label="Open SPA version">Open SPA</a>
+  </div>
+</header>
+<nav class="bottom-nav" aria-label="Bottom navigation">
+  <a href="index.html" aria-label="Home">🏠</a>
+  <a href="highlights.html" aria-label="Highlights">🎬</a>
+  <a href="championships.html" aria-label="Championships">🏅</a>
+  <a href="news.html" aria-label="News">📰</a>
+  <a href="contact.html" aria-label="Contact">✉️</a>
+</nav>
+    <main id="content" tabindex="-1">
+      <header class="page-hero contrast">
+        <h1>Highlights</h1>
+        <p>Embedded fight videos & reels</p>
+      </header>
+      <section class="reels" aria-label="Highlight reels">
+        <div class="thumbs">
+          <img src="assets/img/Videoframe_20250812_233341_com.huawei.himovie.overseas.jpg" data-video="assets/media/soufianefrq_official-20250812-0003.mp4" alt="Highlight 1">
+          <img src="assets/img/Videoframe_20250812_233334_com.huawei.himovie.overseas.jpg" data-video="assets/media/soufianefrq_official-20250812-0002.mp4" alt="Highlight 2">
+          <img src="assets/img/Videoframe_20250812_233320_com.huawei.himovie.overseas.jpg" data-video="assets/media/soufianefrq_official-20250812-0004.mp4" alt="Highlight 3">
+          <img src="assets/img/Videoframe_20250812_233235_com.huawei.himovie.overseas.jpg" data-video="assets/media/soufianefrq_official-20250812-0001.mp4" alt="Highlight 4">
+        </div>
+        <div class="player">
+          <video id="main-player" controls playsinline aria-label="Highlight player"></video>
+          <div class="captions" id="clip-caption" aria-live="polite"></div>
+          <div class="clip-controls">
+            <button class="btn btn-ghost" data-seek="10">+10s</button>
+            <button class="btn btn-ghost" data-seek="-10">-10s</button>
+            <button class="btn btn-ghost" id="inspire">Inspire Me!</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" role="contentinfo">
+  <p>© 2025 Soufiane Farouq — Official profile. All rights reserved.</p>
+  <p>Media & Press: <a href="mailto:soufiane.ringtime@gmail.com">soufiane.ringtime@gmail.com</a></p>
+</footer>
+  </body>
+</html>
